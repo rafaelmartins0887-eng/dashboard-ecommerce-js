@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/index.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <title>Document</title>
+</head>
+
+<body>
+    
+
+    <aside>
+        <h2>TechStore Painel</h2>
+            <ul>
+                <li>Visão Geral</li>
+                <li>Registrar Vendas</li>
+            </ul>
+       
+
+    </aside>
+
+    
+    <main>
+        
+      
+        <header>
+            <h1>Resumo de Vendas - Julho</h1>
+        </header>
+
+       
+        <section class="cards">
+            
+            <div>
+                <h3>Faturamento Total</h3>
+                
+                
+                <p>R$ <span id="faturamento">0.00</span></p>
+            </div>
+
+            <div>
+                <h3>Produtos Vendidos</h3>
+                
+                <p><span id="qtd_vendas">0</span> unidades</p>
+            </div>
+
+        </section>
+
+        
+        <section>
+            
+    <h3>Registrar Nova Venda</h3>
+    
+    
+         <input type="text" id="nome_produto" placeholder="Nome do produto">
+    
+   
+        <input type="number" id="valor_venda" placeholder="Valor da venda">
+    
+         <button onclick="registrarVenda()">Adicionar ao Faturamento</button>
+
+    
+    </section>
+
+       
+        <section class="historico">
+            <h3>Últimas Vendas</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID da Venda</th>
+                        <th>Produto</th>
+                        <th>Valor</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#001</td>
+                        <td>Monitor UltraWide</td>
+                        <td>R$ 1500.00</td>
+                        <td><span class="status-ok">Concluído</span></td>
+                    </tr>
+                    <tr>
+                        <td>#002</td>
+                        <td>Teclado Mecânico</td>
+                        <td>R$ 350.00</td>
+                        <td><span class="status-ok">Concluído</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
